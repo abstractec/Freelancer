@@ -10,6 +10,7 @@ import SwiftData
 
 @Model
 final class Task: Identifiable {
+    var id: UUID = UUID()
     var name: String
     var details: String
     var hasDueDate: Bool
@@ -21,6 +22,7 @@ final class Task: Identifiable {
     var project: Project?
 
     init(name: String, details: String, hasDueDate: Bool, dueDate: Date? = nil, priority: TaskPriority, status: TaskStatus, timestamp: Date, client: Client? = nil, project: Project? = nil) {
+        self.id = UUID()
         self.name = name
         self.details = details
         self.hasDueDate = hasDueDate

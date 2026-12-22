@@ -10,6 +10,7 @@ import SwiftData
 
 @Model
 final class Project {
+    var id: UUID = UUID()
     var timestamp: Date
     var startDate: Date?
     var endDate: Date?
@@ -22,6 +23,7 @@ final class Project {
     @Relationship(deleteRule: .nullify, inverse: \Invoice.project) var invoices: [Invoice]
 
     init(timestamp: Date, name: String, status: ProjectStatus, client: Client?, details: String, tasks: [Task], billables: [Billable], invoices: [Invoice] = []) {
+        self.id = UUID()
         self.timestamp = timestamp
         self.name = name
         self.status = status
@@ -33,6 +35,7 @@ final class Project {
     }
 
     init(timestamp: Date, name: String, status: ProjectStatus, details: String, tasks: [Task], billables: [Billable], invoices: [Invoice] = []) {
+        self.id = UUID()
         self.timestamp = timestamp
         self.name = name
         self.status = status

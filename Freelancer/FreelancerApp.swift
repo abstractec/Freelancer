@@ -58,7 +58,12 @@ struct FreelancerApp: App {
         WindowGroup {
             ContentView()
                 .task {
-                    _ = UserSettingsStore.shared(in: sharedModelContainer.mainContext)
+                    let context = sharedModelContainer.mainContext
+                    _ = UserSettingsStore.shared(in: context)
+                    ModelIDBackfill.run(in: context)
+                    #if os(macOS)
+                    MCPBridgeController.shared.start(container: sharedModelContainer)
+                    #endif
                 }
         }
         .modelContainer(sharedModelContainer)

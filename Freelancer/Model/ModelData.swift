@@ -32,6 +32,7 @@ class ModelData {
             modelContainer = try ModelContainer(for: schema, configurations: [modelConfiguration])
             insertSampleData()
             _ = UserSettingsStore.shared(in: context)
+            ModelIDBackfill.run(in: context)
         } catch {
             fatalError("Could not create ModelContainer: \(error)")
         }

@@ -8,16 +8,25 @@
 import SwiftUI
 import SwiftData
 import UniformTypeIdentifiers
+#if os(macOS)
+import AppKit
+#endif
 
 struct AppSettingsView: View {
     @Environment(\.modelContext) private var modelContext
     @Query private var allSettings: [UserSettings]
+    #if os(macOS)
+    @ObservedObject private var mcp = MCPBridgeController.shared
+    #endif
     
     @State private var showingRateList = false
     @State private var showingTaxesList = false
     @State private var showingLogoPicker = false
     @State private var logoRevision = 0
     @State private var sequenceDraft = ""
+    #if os(macOS)
+    @State private var copiedMCPConfig = false
+    #endif
     
     private var settings: UserSettings {
         if let existing = allSettings.first {
@@ -86,6 +95,31 @@ struct AppSettingsView: View {
                     Label("Taxes", systemImage: "percent")
                 }
             }
+            
+            #if os(macOS)
+            Section {
+                Toggle("Enable MCP server", isOn: Binding(
+                    get: { mcp.isEnabled },
+                    set: { mcp.setEnabled($0) }
+                ))
+                LabeledContent("Status", value: mcp.statusMessage)
+                LabeledContent("Helper") {
+                    Text(mcp.helperPath)
+                        .font(.caption)
+                        .textSelection(.enabled)
+                        .multilineTextAlignment(.trailing)
+                }
+                Button(copiedMCPConfig ? "Copied" : "Copy Cursor config") {
+                    NSPasteboard.general.clearContents()
+                    NSPasteboard.general.setString(mcp.cursorConfigJSON, forType: .string)
+                    copiedMCPConfig = true
+                }
+            } header: {
+                Text("MCP")
+            } footer: {
+                Text("Cursor or Claude can read and write Freelancer data while this Mac app is open. iPhone and iPad builds do not include MCP.")
+            }
+            #endif
             
             Section {
                 Text("Data is stored on this device. Mac ↔ iPhone sync needs a paid Apple Developer Program membership and CloudKit (see README).")

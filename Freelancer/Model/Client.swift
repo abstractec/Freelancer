@@ -10,6 +10,7 @@ import SwiftData
 
 @Model
 final class Client {
+    var id: UUID = UUID()
     var timestamp: Date = Date()
     var name: String
     var details: String
@@ -30,6 +31,7 @@ final class Client {
         projects: [Project],
         tasks: [Task]
     ) {
+        self.id = UUID()
         self.timestamp = timestamp
         self.name = name
         self.details = details

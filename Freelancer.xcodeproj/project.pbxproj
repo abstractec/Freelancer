@@ -66,6 +66,19 @@
 		7BC0837E2C3284C300D165CD /* ClientList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BC0837D2C3284C300D165CD /* ClientList.swift */; };
 		7BC083802C32852D00D165CD /* ClientRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BC0837F2C32852D00D165CD /* ClientRow.swift */; };
 		7BC083842C32859700D165CD /* ModelData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BC083832C32859700D165CD /* ModelData.swift */; };
+
+		7B4D00012E9C0001001E1CCF /* ModelIDBackfill.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B4D00022E9C0001001E1CCF /* ModelIDBackfill.swift */; };
+		7B4D00262E9C0001001E1CCF /* ModelIDBackfill.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B4D00022E9C0001001E1CCF /* ModelIDBackfill.swift */; };
+		7B4D00032E9C0001001E1CCF /* MCPBridgeProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B4D00042E9C0001001E1CCF /* MCPBridgeProtocol.swift */; platformFilter = macos; };
+		7B4D00052E9C0001001E1CCF /* MCPCommandDispatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B4D00062E9C0001001E1CCF /* MCPCommandDispatcher.swift */; platformFilter = macos; };
+		7B4D00072E9C0001001E1CCF /* MCPBridgeServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B4D00082E9C0001001E1CCF /* MCPBridgeServer.swift */; platformFilter = macos; };
+		7B4D00092E9C0001001E1CCF /* MCPCommandDispatcherTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B4D000A2E9C0001001E1CCF /* MCPCommandDispatcherTests.swift */; };
+		7B4D000B2E9C0001001E1CCF /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B4D000C2E9C0001001E1CCF /* main.swift */; };
+		7B4D000D2E9C0001001E1CCF /* AppBridgeClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B4D000E2E9C0001001E1CCF /* AppBridgeClient.swift */; };
+		7B4D000F2E9C0001001E1CCF /* MCPValueBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B4D00102E9C0001001E1CCF /* MCPValueBridge.swift */; };
+		7B4D00112E9C0001001E1CCF /* FreelancerMCPTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B4D00122E9C0001001E1CCF /* FreelancerMCPTools.swift */; };
+		7B4D00132E9C0001001E1CCF /* MCPBridgeProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B4D00042E9C0001001E1CCF /* MCPBridgeProtocol.swift */; };
+		7B4D00142E9C0001001E1CCF /* MCP in Frameworks */ = {isa = PBXBuildFile; platformFilter = macos; productRef = 7B4D00152E9C0001001E1CCF /* MCP */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -82,6 +95,14 @@
 			proxyType = 1;
 			remoteGlobalIDString = 7BC0833F2C31804600D165CD;
 			remoteInfo = Freelancer;
+		};
+
+		7B4D00182E9C0001001E1CCF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7BC083382C31804600D165CD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7B4D00192E9C0001001E1CCF;
+			remoteInfo = FreelancerMCP;
 		};
 /* End PBXContainerItemProxy section */
 
@@ -141,7 +162,62 @@
 		7BC0837D2C3284C300D165CD /* ClientList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientList.swift; sourceTree = "<group>"; };
 		7BC0837F2C32852D00D165CD /* ClientRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientRow.swift; sourceTree = "<group>"; };
 		7BC083832C32859700D165CD /* ModelData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelData.swift; sourceTree = "<group>"; };
+
+		7B4D00022E9C0001001E1CCF /* ModelIDBackfill.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelIDBackfill.swift; sourceTree = "<group>"; };
+		7B4D00042E9C0001001E1CCF /* MCPBridgeProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MCPBridgeProtocol.swift; sourceTree = "<group>"; };
+		7B4D00062E9C0001001E1CCF /* MCPCommandDispatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MCPCommandDispatcher.swift; sourceTree = "<group>"; };
+		7B4D00082E9C0001001E1CCF /* MCPBridgeServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MCPBridgeServer.swift; sourceTree = "<group>"; };
+		7B4D000A2E9C0001001E1CCF /* MCPCommandDispatcherTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MCPCommandDispatcherTests.swift; sourceTree = "<group>"; };
+		7B4D000C2E9C0001001E1CCF /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		7B4D000E2E9C0001001E1CCF /* AppBridgeClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppBridgeClient.swift; sourceTree = "<group>"; };
+		7B4D00102E9C0001001E1CCF /* MCPValueBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MCPValueBridge.swift; sourceTree = "<group>"; };
+		7B4D00122E9C0001001E1CCF /* FreelancerMCPTools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreelancerMCPTools.swift; sourceTree = "<group>"; };
+		7B4D001A2E9C0001001E1CCF /* FreelancerMCP.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FreelancerMCP.entitlements; sourceTree = "<group>"; };
+		7B4D00172E9C0001001E1CCF /* FreelancerMCP */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = FreelancerMCP; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+
+/* Begin PBXShellScriptBuildPhase section */
+		7B4D001E2E9C0001001E1CCF /* Embed MCP Helper */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(BUILT_PRODUCTS_DIR)/FreelancerMCP",
+			);
+			name = "Embed MCP Helper";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if [ \"${PLATFORM_NAME}\" != \"macosx\" ]; then\n  exit 0\nfi\nSRC=\"${BUILT_PRODUCTS_DIR}/FreelancerMCP\"\nDST=\"${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/MacOS/FreelancerMCP\"\nif [ ! -f \"$SRC\" ]; then\n  echo \"error: FreelancerMCP helper is missing at $SRC\"\n  exit 1\nfi\n/bin/mkdir -p \"$(dirname \"$DST\")\"\n/bin/cp -f \"$SRC\" \"$DST\"\n/bin/chmod +x \"$DST\"\nif [ \"${CODE_SIGNING_ALLOWED}\" != \"NO\" ] && [ -n \"${EXPANDED_CODE_SIGN_IDENTITY}\" ]; then\n  /usr/bin/codesign --force --sign \"${EXPANDED_CODE_SIGN_IDENTITY}\" --timestamp=none --preserve-metadata=identifier,entitlements,flags \"$DST\"\nfi\n";
+		};
+		7B4D00252E9C0001001E1CCF /* Remove MCP Helper From Non-Mac Builds */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Remove MCP Helper From Non-Mac Builds";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if [ \"${PLATFORM_NAME}\" = \"macosx\" ]; then\n  exit 0\nfi\n/bin/rm -f \"${TARGET_BUILD_DIR}/${WRAPPER_NAME}/FreelancerMCP\" \"${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/MacOS/FreelancerMCP\" \"${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/FreelancerMCP\"\n/bin/rmdir \"${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/MacOS\" 2>/dev/null || true\n";
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		7BC0833D2C31804600D165CD /* Frameworks */ = {
@@ -162,6 +238,15 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		7B4D001B2E9C0001001E1CCF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7B4D00142E9C0001001E1CCF /* MCP in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -253,6 +338,7 @@
 			isa = PBXGroup;
 			children = (
 				7BC083422C31804600D165CD /* Freelancer */,
+				7B4D001C2E9C0001001E1CCF /* FreelancerMCP */,
 				7BC083562C31804800D165CD /* FreelancerTests */,
 				7BC083602C31804800D165CD /* FreelancerUITests */,
 				7BC083412C31804600D165CD /* Products */,
@@ -265,6 +351,7 @@
 			isa = PBXGroup;
 			children = (
 				7BC083402C31804600D165CD /* Freelancer.app */,
+				7B4D00172E9C0001001E1CCF /* FreelancerMCP */,
 				7BC083532C31804800D165CD /* FreelancerTests.xctest */,
 				7BC0835D2C31804800D165CD /* FreelancerUITests.xctest */,
 			);
@@ -274,6 +361,7 @@
 		7BC083422C31804600D165CD /* Freelancer */ = {
 			isa = PBXGroup;
 			children = (
+				7B4D001D2E9C0001001E1CCF /* MCP */,
 				7B7E4CE52E59BDBD00090787 /* Taxes */,
 				7B7E4CE22E59BB9C00090787 /* Settings */,
 				7B7E4CDC2E59741800090787 /* Invoice */,
@@ -309,6 +397,7 @@
 			children = (
 				7BC083572C31804800D165CD /* FreelancerTests.swift */,
 				7BA536F22C5C8B21003D42F0 /* TaskTests.swift */,
+				7B4D000A2E9C0001001E1CCF /* MCPCommandDispatcherTests.swift */,
 			);
 			path = FreelancerTests;
 			sourceTree = "<group>";
@@ -334,6 +423,7 @@
 				7B2110D22E573437008A5D64 /* Billable.swift */,
 				7B2110D52E5734F8008A5D64 /* Rate.swift */,
 				7B7E4CDF2E5976CF00090787 /* Invoice.swift */,
+				7B4D00022E9C0001001E1CCF /* ModelIDBackfill.swift */,
 			);
 			path = Model;
 			sourceTree = "<group>";
@@ -357,6 +447,29 @@
 			path = Resources;
 			sourceTree = "<group>";
 		};
+
+		7B4D001C2E9C0001001E1CCF /* FreelancerMCP */ = {
+			isa = PBXGroup;
+			children = (
+				7B4D000C2E9C0001001E1CCF /* main.swift */,
+				7B4D000E2E9C0001001E1CCF /* AppBridgeClient.swift */,
+				7B4D00102E9C0001001E1CCF /* MCPValueBridge.swift */,
+				7B4D00122E9C0001001E1CCF /* FreelancerMCPTools.swift */,
+				7B4D001A2E9C0001001E1CCF /* FreelancerMCP.entitlements */,
+			);
+			path = FreelancerMCP;
+			sourceTree = "<group>";
+		};
+		7B4D001D2E9C0001001E1CCF /* MCP */ = {
+			isa = PBXGroup;
+			children = (
+				7B4D00042E9C0001001E1CCF /* MCPBridgeProtocol.swift */,
+				7B4D00062E9C0001001E1CCF /* MCPCommandDispatcher.swift */,
+				7B4D00082E9C0001001E1CCF /* MCPBridgeServer.swift */,
+			);
+			path = MCP;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -367,10 +480,13 @@
 				7BC0833C2C31804600D165CD /* Sources */,
 				7BC0833D2C31804600D165CD /* Frameworks */,
 				7BC0833E2C31804600D165CD /* Resources */,
+				7B4D001E2E9C0001001E1CCF /* Embed MCP Helper */,
+				7B4D00252E9C0001001E1CCF /* Remove MCP Helper From Non-Mac Builds */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				7B4D001F2E9C0001001E1CCF /* PBXTargetDependency */,
 			);
 			name = Freelancer;
 			productName = Freelancer;
@@ -413,6 +529,26 @@
 			productReference = 7BC0835D2C31804800D165CD /* FreelancerUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+
+		7B4D00192E9C0001001E1CCF /* FreelancerMCP */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7B4D00202E9C0001001E1CCF /* Build configuration list for PBXNativeTarget "FreelancerMCP" */;
+			buildPhases = (
+				7B4D00212E9C0001001E1CCF /* Sources */,
+				7B4D001B2E9C0001001E1CCF /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FreelancerMCP;
+			packageProductDependencies = (
+				7B4D00152E9C0001001E1CCF /* MCP */,
+			);
+			productName = FreelancerMCP;
+			productReference = 7B4D00172E9C0001001E1CCF /* FreelancerMCP */;
+			productType = "com.apple.product-type.tool";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -425,6 +561,9 @@
 				TargetAttributes = {
 					7BC0833F2C31804600D165CD = {
 						CreatedOnToolsVersion = 15.4;
+					};
+					7B4D00192E9C0001001E1CCF = {
+						CreatedOnToolsVersion = 26.2;
 					};
 					7BC083522C31804800D165CD = {
 						CreatedOnToolsVersion = 15.4;
@@ -445,11 +584,15 @@
 				Base,
 			);
 			mainGroup = 7BC083372C31804600D165CD;
+			packageReferences = (
+				7B4D00222E9C0001001E1CCF /* XCRemoteSwiftPackageReference "swift-sdk" */,
+			);
 			productRefGroup = 7BC083412C31804600D165CD /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				7BC0833F2C31804600D165CD /* Freelancer */,
+				7B4D00192E9C0001001E1CCF /* FreelancerMCP */,
 				7BC083522C31804800D165CD /* FreelancerTests */,
 				7BC0835C2C31804800D165CD /* FreelancerUITests */,
 			);
@@ -529,6 +672,10 @@
 				7B7B85982C3D13E500BDA451 /* Task.swift in Sources */,
 				7BC083802C32852D00D165CD /* ClientRow.swift in Sources */,
 				7B7E4CEF2E59C05500090787 /* UserSettings.swift in Sources */,
+				7B4D00012E9C0001001E1CCF /* ModelIDBackfill.swift in Sources */,
+				7B4D00032E9C0001001E1CCF /* MCPBridgeProtocol.swift in Sources */,
+				7B4D00052E9C0001001E1CCF /* MCPCommandDispatcher.swift in Sources */,
+				7B4D00072E9C0001001E1CCF /* MCPBridgeServer.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -549,6 +696,8 @@
 				7B7E4CE92E59BDE900090787 /* Tax.swift in Sources */,
 				7B2110D62E5734F8008A5D64 /* Rate.swift in Sources */,
 				7B7E4CE12E5976CF00090787 /* Invoice.swift in Sources */,
+				7B4D00092E9C0001001E1CCF /* MCPCommandDispatcherTests.swift in Sources */,
+				7B4D00262E9C0001001E1CCF /* ModelIDBackfill.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -558,6 +707,19 @@
 			files = (
 				7BC083622C31804800D165CD /* FreelancerUITests.swift in Sources */,
 				7BC083642C31804800D165CD /* FreelancerUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		7B4D00212E9C0001001E1CCF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7B4D000B2E9C0001001E1CCF /* main.swift in Sources */,
+				7B4D000D2E9C0001001E1CCF /* AppBridgeClient.swift in Sources */,
+				7B4D000F2E9C0001001E1CCF /* MCPValueBridge.swift in Sources */,
+				7B4D00112E9C0001001E1CCF /* FreelancerMCPTools.swift in Sources */,
+				7B4D00132E9C0001001E1CCF /* MCPBridgeProtocol.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -574,8 +736,37 @@
 			target = 7BC0833F2C31804600D165CD /* Freelancer */;
 			targetProxy = 7BC0835E2C31804800D165CD /* PBXContainerItemProxy */;
 		};
+
+		7B4D001F2E9C0001001E1CCF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			platformFilter = macos;
+			platformFilters = (
+				macos,
+			);
+			target = 7B4D00192E9C0001001E1CCF /* FreelancerMCP */;
+			targetProxy = 7B4D00182E9C0001001E1CCF /* PBXContainerItemProxy */;
+		};
 /* End PBXTargetDependency section */
 
+
+/* Begin XCRemoteSwiftPackageReference section */
+		7B4D00222E9C0001001E1CCF /* XCRemoteSwiftPackageReference "swift-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/modelcontextprotocol/swift-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		7B4D00152E9C0001001E1CCF /* MCP */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7B4D00222E9C0001001E1CCF /* XCRemoteSwiftPackageReference "swift-sdk" */;
+			productName = MCP;
+		};
+/* End XCSwiftPackageProductDependency section */
 /* Begin XCBuildConfiguration section */
 		7BC083652C31804800D165CD /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -713,6 +904,7 @@
 				DEVELOPMENT_TEAM = SM33J5TYWZ;
 				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -733,6 +925,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				INFOPLIST_KEY_FreelancerAppGroup = "$(DEVELOPMENT_TEAM).com.abstractec.Freelancer";
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.abstractec.Freelancer;
@@ -761,6 +954,7 @@
 				DEVELOPMENT_TEAM = SM33J5TYWZ;
 				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -781,6 +975,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				INFOPLIST_KEY_FreelancerAppGroup = "$(DEVELOPMENT_TEAM).com.abstractec.Freelancer";
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.abstractec.Freelancer;
@@ -865,6 +1060,51 @@
 			};
 			name = Release;
 		};
+
+		7B4D00232E9C0001001E1CCF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = FreelancerMCP/FreelancerMCP.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CREATE_INFOPLIST_SECTION_IN_BINARY = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SM33J5TYWZ;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_FreelancerAppGroup = "$(DEVELOPMENT_TEAM).com.abstractec.Freelancer";
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.abstractec.Freelancer.mcp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		7B4D00242E9C0001001E1CCF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = FreelancerMCP/FreelancerMCP.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CREATE_INFOPLIST_SECTION_IN_BINARY = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SM33J5TYWZ;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_FreelancerAppGroup = "$(DEVELOPMENT_TEAM).com.abstractec.Freelancer";
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.abstractec.Freelancer.mcp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -900,6 +1140,16 @@
 			buildConfigurations = (
 				7BC0836E2C31804800D165CD /* Debug */,
 				7BC0836F2C31804800D165CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+		7B4D00202E9C0001001E1CCF /* Build configuration list for PBXNativeTarget "FreelancerMCP" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7B4D00232E9C0001001E1CCF /* Debug */,
+				7B4D00242E9C0001001E1CCF /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
