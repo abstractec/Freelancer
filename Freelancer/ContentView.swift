@@ -45,6 +45,9 @@ struct ContentView: View {
                         Image(systemName: "doc.text")
                     }
                     .tag(SidebarSelection.invoices)
+                    
+                    Label("Reports", systemImage: "chart.bar")
+                        .tag(SidebarSelection.reports)
                 }
                 
                 Section("Clients") {
@@ -140,6 +143,8 @@ struct ContentView: View {
             AllTasks(tasks: tasks)
         case .invoices:
             AllInvoices()
+        case .reports:
+            ReportsView()
         case .client(let id):
             if let client = clients.first(where: { $0.persistentModelID == id }) {
                 ClientDetail(client: client, selection: $selection)
@@ -156,7 +161,7 @@ struct ContentView: View {
             ContentUnavailableView(
                 "Select an item",
                 systemImage: "sidebar.left",
-                description: Text("Choose Tasks, Invoices, a client, or a project from the sidebar.")
+                description: Text("Choose Tasks, Invoices, Reports, a client, or a project from the sidebar.")
             )
         }
     }
