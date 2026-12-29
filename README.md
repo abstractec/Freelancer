@@ -10,6 +10,7 @@ You must accept full responsibility for using this software to manage finances. 
 - Track tasks for a client or a project, and see every task in one list.
 - Record billables on a project as either time (a rate plus a start and end) or a fixed cost (an amount, currency, and a start and end).
 - Build an invoice by choosing open billables and an optional tax. Payment terms on the client set the due date, and past-due invoices are marked in the sidebar.
+- Open **Reports** to see money over time, with a separate chart for each currency. Filter by duration and show the chart by day, week, or month. Totals are invoiced billable amounts before tax, dated by when the work started, and split into invoiced and paid.
 - Export an invoice to PDF. The page uses your company name, address, logo, and bank details, plus the client address.
 - On the Mac, let Cursor or Claude read and write this data through MCP while the app is open.
 

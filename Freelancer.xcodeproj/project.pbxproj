@@ -79,6 +79,9 @@
 		7B4D00112E9C0001001E1CCF /* FreelancerMCPTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B4D00122E9C0001001E1CCF /* FreelancerMCPTools.swift */; };
 		7B4D00132E9C0001001E1CCF /* MCPBridgeProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B4D00042E9C0001001E1CCF /* MCPBridgeProtocol.swift */; };
 		7B4D00142E9C0001001E1CCF /* MCP in Frameworks */ = {isa = PBXBuildFile; platformFilter = macos; productRef = 7B4D00152E9C0001001E1CCF /* MCP */; };
+		7B4D00312E9C0001001E1CCF /* MoneyReport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B4D00302E9C0001001E1CCF /* MoneyReport.swift */; };
+		7B4D00332E9C0001001E1CCF /* ReportsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B4D00322E9C0001001E1CCF /* ReportsView.swift */; };
+		7B4D00352E9C0001001E1CCF /* MoneyReportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B4D00342E9C0001001E1CCF /* MoneyReportTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -174,6 +177,9 @@
 		7B4D00122E9C0001001E1CCF /* FreelancerMCPTools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreelancerMCPTools.swift; sourceTree = "<group>"; };
 		7B4D001A2E9C0001001E1CCF /* FreelancerMCP.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FreelancerMCP.entitlements; sourceTree = "<group>"; };
 		7B4D00172E9C0001001E1CCF /* FreelancerMCP */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = FreelancerMCP; sourceTree = BUILT_PRODUCTS_DIR; };
+		7B4D00302E9C0001001E1CCF /* MoneyReport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoneyReport.swift; sourceTree = "<group>"; };
+		7B4D00322E9C0001001E1CCF /* ReportsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportsView.swift; sourceTree = "<group>"; };
+		7B4D00342E9C0001001E1CCF /* MoneyReportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoneyReportTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 
@@ -305,6 +311,15 @@
 			path = Invoice;
 			sourceTree = "<group>";
 		};
+		7B4D00362E9C0001001E1CCF /* Reports */ = {
+			isa = PBXGroup;
+			children = (
+				7B4D00302E9C0001001E1CCF /* MoneyReport.swift */,
+				7B4D00322E9C0001001E1CCF /* ReportsView.swift */,
+			);
+			path = Reports;
+			sourceTree = "<group>";
+		};
 		7B7E4CE22E59BB9C00090787 /* Settings */ = {
 			isa = PBXGroup;
 			children = (
@@ -365,6 +380,7 @@
 				7B7E4CE52E59BDBD00090787 /* Taxes */,
 				7B7E4CE22E59BB9C00090787 /* Settings */,
 				7B7E4CDC2E59741800090787 /* Invoice */,
+				7B4D00362E9C0001001E1CCF /* Reports */,
 				7B7E4CD42E582C1200090787 /* Billable */,
 				7B7E4CD12E58277400090787 /* Rate */,
 				7BA536F82C5C91A3003D42F0 /* Util */,
@@ -398,6 +414,7 @@
 				7BC083572C31804800D165CD /* FreelancerTests.swift */,
 				7BA536F22C5C8B21003D42F0 /* TaskTests.swift */,
 				7B4D000A2E9C0001001E1CCF /* MCPCommandDispatcherTests.swift */,
+				7B4D00342E9C0001001E1CCF /* MoneyReportTests.swift */,
 			);
 			path = FreelancerTests;
 			sourceTree = "<group>";
@@ -676,6 +693,8 @@
 				7B4D00032E9C0001001E1CCF /* MCPBridgeProtocol.swift in Sources */,
 				7B4D00052E9C0001001E1CCF /* MCPCommandDispatcher.swift in Sources */,
 				7B4D00072E9C0001001E1CCF /* MCPBridgeServer.swift in Sources */,
+				7B4D00312E9C0001001E1CCF /* MoneyReport.swift in Sources */,
+				7B4D00332E9C0001001E1CCF /* ReportsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -698,6 +717,7 @@
 				7B7E4CE12E5976CF00090787 /* Invoice.swift in Sources */,
 				7B4D00092E9C0001001E1CCF /* MCPCommandDispatcherTests.swift in Sources */,
 				7B4D00262E9C0001001E1CCF /* ModelIDBackfill.swift in Sources */,
+				7B4D00352E9C0001001E1CCF /* MoneyReportTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
